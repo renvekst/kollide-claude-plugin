@@ -22,6 +22,6 @@ To work a step:
 3. **Draft the answer** from what is on record and what the user tells you. Answer every question on the card, and say which inputs you used.
 4. **Show the draft to the user** and change it until they are satisfied.
 5. **Submit** with the submit tool. Kollide checks the draft against the step's own rules and returns what passed, what is missing and a link.
-6. **Tell the user** what passed and what is missing, and give them the link. A submitted draft is a proposal: nothing is saved to their records until a named person confirms it on kollide.eu.
+6. **Tell the user** what passed and what is missing, and where in Kollide to confirm it. A submitted draft is a proposal: nothing is saved to their records until a named person confirms it in Kollide.
 
-If a tool answers that nothing was found, say plainly what is missing (for example, no fund picked or no company workspace yet) and that it is set up on kollide.eu.
+If a tool answers that nothing was found, say plainly what is missing (for example, no fund picked or no company workspace yet) and that it is set up in Kollide.
