@@ -10,5 +10,18 @@
   "homepage": "https://kollide.eu/claude",
   "license": "MIT",
   "icon": ".claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://kollide.eu/legal/privacy#ai-apps"
+  "privacyPolicyUrl": "https://kollide.eu/legal/privacy#ai-apps",
+  "keywords": [
+    "venture",
+    "startups",
+    "investors",
+    "fundraising",
+    "venture capital",
+    "accelerator",
+    "nordics",
+    "market data"
+  ],
+  "repository": "https://github.com/renvekst/kollide-claude-plugin",
+  "documentationUrl": "https://kollide.eu/claude",
+  "supportUrl": "mailto:hello@kollide.eu"
 }
