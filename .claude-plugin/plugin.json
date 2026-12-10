@@ -3,7 +3,12 @@
   "displayName": "Venture Market by Kollide",
   "version": "1.0.0",
   "description": "Run Kollide from your own Claude: work every step of Concept, Investor, Market, Accelerator and Scale OS, find the Nordic investors that fit your round, and ask Kollide's industry library.",
-  "author": { "name": "Kollide", "url": "https://kollide.eu" },
+  "author": {
+    "name": "Kollide",
+    "url": "https://kollide.eu"
+  },
   "homepage": "https://kollide.eu/claude",
-  "license": "MIT"
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://kollide.eu/legal/privacy#ai-apps"
 }
