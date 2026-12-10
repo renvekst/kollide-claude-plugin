@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kollide": {
+      "type": "http",
+      "url": "https://kollide.eu/api/mcp"
+    }
+  }
+}
